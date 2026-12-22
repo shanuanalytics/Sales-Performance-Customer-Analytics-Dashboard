@@ -14,19 +14,19 @@ The goal? Make sales performance easier to understand, spot customer trends, and
 
 A closer look at sales trends, KPIs, product performance and deal sizes.
 
-![Sales Overview](Screenshots/Sales_Overview.png)
+![Sales Overview](screenshots/sales_overview.png)
 
 ### 02. Customer & Geography Insights 
 
 Who's bringing in the revenue? Which cities and countries are leading? Let's find out.
 
-![Customer Analytics](Screenshots/Customer_Geography.png)
+![Customer Analytics](screenshots/customer_overview.png)
 
 ### 03. More Dashboard Insights 
 
 Exploring sales patterns and business performance through interactive visuals.
 
-![Sales Trends](Screenshots/Sales_Trends.png)
+![Sales Trends](screenshots/sales_trends.png)
 
 ## 📌 The Numbers That Matter
 
